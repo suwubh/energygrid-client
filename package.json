@@ -1,0 +1,17 @@
+{
+  "name": "energygrid-client",
+  "version": "1.0.0",
+  "description": "solution to assignment",
+  "main": "client.js",
+  "scripts": {
+    "start": "node client.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "energygrid",
+    "api-client",
+    "rate-limiting",
+    "data-aggregator"
+  ],
+  "author": "Subhankar Satpathy"
+}
